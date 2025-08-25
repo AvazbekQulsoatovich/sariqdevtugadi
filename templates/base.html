@@ -1,0 +1,20 @@
+
+{% block extrahead %}
+ <script>window.CKEDITOR_BASEPATH = '/static/ckeditor/ckeditor/';</script>
+{{block.super}}
+{% endblock%}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}bosh{% endblock title %}</title>
+</head>
+<body>
+<a class="dropdown-item" href="{% url 'article_new'%}"> Ynagi post qo'shish</a>
+{% block content %}
+
+{% endblock content %}
+
+</body>
+</html>

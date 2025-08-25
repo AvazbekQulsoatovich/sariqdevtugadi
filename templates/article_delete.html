@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Post o'chirish</h2>
+
+<form method="post">
+    {% csrf_token %}
+    <p>"{{ object.title }}" nomli postni o'chirishni xohlaysizmi?</p>
+    <button class="btn btn-danger ml-2" type="submit">HA</button>
+    <a href="{% url 'article_list' %}" class="btn btn-secondary">Yo‘q</a>
+</form>
+{% endblock content %}
